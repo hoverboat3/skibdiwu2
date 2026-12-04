@@ -1,4 +1,47 @@
 # skibdiwu2
+CONTEXT FOR THIS CONVERSATION
+
+I'm choosing a sex doll (adult, silicone or TPE) and want help comparing options and vetting sellers. Please keep answers practical and direct.
+
+MY SITUATION
+- Location: Singapore. Living in an NTU dorm, single room (no roommate). May live in Japan for a while later and consider buying there.
+- Discretion, storage and handling matter because of the dorm.
+
+MY PREFERENCES (what I've said)
+- Height: I enjoy both tall and short dolls, so height isn't a tiebreaker.
+- Build: petite or slim. Smaller butt preferred (roughly 78-88 cm hips).
+- Bust: matters a good amount. I want about a D cup (I use breast play), unless the vaginal/anal channels are good enough to make up for a smaller bust.
+- Currently leaning toward a TORSO + HEAD (easier to store and hide than a full body). I earlier leaned toward a tall doll, but the dorm makes that impractical.
+- Channels: I want good vaginal and anal channels, ideally a removable insert so cleaning is easy.
+- Head: I considered the "Queen" head. Oral function needs a Soft Head or ROS head upgrade.
+
+MY SUGGESTED CRITERIA (from earlier discussion, not strict)
+- Weight: ideally under about 20 kg for a torso. A full-size 171 cm doll is about 32-34 kg reduced, too heavy for my dorm.
+- Verify material: ask if it's TPE or silicone, and whether "Fusion" or other material names mean something specific.
+
+THINGS I HAVE NOT TOLD YOU
+- Budget (I haven't stated one).
+- Whether I want TPE or silicone.
+
+OPTIONS I HAVE LOOKED AT
+- Nina: 151 cm, 71 cm bust, 79.5 hips, about 19.5 kg reduced, silicone. Lightest and best hip match, but the smallest bust.
+- Lia (Starpery 171 cm D "Snow"): 85.5 bust, 93 hips, about 32 kg reduced + 2 kg head. Listed at S$2,299 on friskybusiness.sg. Full-body doll, so too heavy for the dorm.
+- Queen 105 cm E-cup "torso" (Starpery): 88 bust, 92 hips, 28 kg reduced. Has legs, so the "torso" label is confusing.
+- Starpery torso range (starpery.com/product-category/torso): 85 cm G-cup torsos about $1,299-$1,780; 105 cm E-cup (Hao, Rozanne, Queen) about $2,249. No D-cup torso found.
+- Starpery configurator: TPE saves $500, removable insert vagina available, depths 14 or 18 cm.
+
+QUESTIONS I STILL NEED ANSWERED (for sellers)
+- Net weight with weight reduction.
+- Whether channels are removable inserts, plus depth and diameter.
+- Bust material (gel or solid) and firmness.
+- Whether oral needs a Soft or ROS head.
+- Warranty, return policy, what happens if customs seizes the parcel.
+- Packaging and delivery to a dorm (plain box, signature).
+- Whether the S$2,299 Frisky price is TPE or silicone and which head is included.
+
+WHAT I WANT FROM YOU
+Help me narrow to 2-3 torso options (D cup or close, petite, light), compare them in a table, and draft questions to send to sellers.
+
 some links
 
 https://wallhaven.cc/w/5w8yp8 🤤
